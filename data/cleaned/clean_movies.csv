@@ -1,0 +1,301 @@
+Movie Name,Genre,Ratings,Votes,Duration
+Freaky Tales,Action,6.2,18000,107.0
+40 Acres,Action,6.5,6900,113.0
+The Unholy Trinity,Action,5.5,6600,95.0
+Thelma,Action,7.0,28000,98.0
+Dune: Part Two,Action Epic,8.4,735000,166.0
+Deadpool & Wolverine,Action Epic,7.5,565000,128.0
+Road House,Action Epic,6.2,185000,121.0
+Furiosa: A Mad Max Saga,Action Epic,7.5,319000,148.0
+Gladiator II,Action Epic,6.5,294000,148.0
+Godzilla x Kong: The New Empire,Action Epic,6.0,134000,115.0
+Transformers One,Action Epic,7.6,65000,104.0
+Bad Boys: Ride or Die,Action Epic,6.5,113000,115.0
+Borderlands,Action Epic,4.7,58000,101.0
+Kingdom of the Planet of the Apes,Action Epic,6.8,168000,145.0
+Monkey Man,Action Epic,6.8,100000,121.0
+Atlas,Action Epic,5.7,60000,118.0
+The Lord of the Rings: The War of the Rohirrim,Adult Animation,6.3,40000,134.0
+Alien: Romulus,Alien Invasion,7.1,286000,119.0
+Venom: The Last Dance,Alien Invasion,6.0,155000,110.0
+A Quiet Place: Day One,Alien Invasion,6.3,175000,99.0
+Elevation,Alien Invasion,5.6,31000,91.0
+The Wild Robot,Animal Adventure,8.2,221000,102.0
+Sonic the Hedgehog 3,Animal Adventure,6.9,80000,110.0
+Flow,Animal Adventure,7.8,126000,85.0
+Kung Fu Panda 4,Animal Adventure,6.3,81000,94.0
+Mufasa: The Lion King,Animal Adventure,6.6,82000,118.0
+Paddington in Peru,Animal Adventure,6.6,35000,106.0
+The Garfield Movie,Animal Adventure,5.7,28000,101.0
+I Was a Stranger,Arabic,8.3,12000,103.0
+Subservience,Artificial Intelligence,5.4,36000,106.0
+Afraid,Artificial Intelligence,5.2,17000,84.0
+Hunting Matthew Nichols,B-Horror,5.7,709,89.0
+Shelby Oaks,B-Horror,5.4,12000,91.0
+Tarot,B-Horror,4.8,39000,92.0
+Ordinary Angels,Biography,7.4,20000,118.0
+The Substance,Body Horror,7.2,417000,141.0
+Longlegs,Body Horror,6.5,223000,101.0
+Smile 2,Body Horror,6.7,140000,127.0
+Beetlejuice Beetlejuice,Body Horror,6.6,173000,105.0
+The Damned,Body Horror,5.7,8800,89.0
+Immaculate,Body Horror,5.8,61000,89.0
+I Saw the TV Glow,Body Horror,5.8,45000,100.0
+Cuckoo,Body Horror,5.7,34000,102.0
+Strange Harvest,Body Horror,6.3,6000,94.0
+Nightbitch,Body Horror,5.5,24000,99.0
+Shell,Body Horror,4.9,4000,100.0
+Terrifier 3,Body Horror,6.2,62000,125.0
+A Real Pain,Buddy Comedy,7.0,140000,90.0
+The Instigators,Buddy Comedy,6.2,43000,101.0
+Snack Shack,Buddy Comedy,7.0,17000,112.0
+Drive-Away Dolls,Buddy Comedy,5.4,28000,84.0
+Beverly Hills Cop: Axel F,Buddy Comedy,6.4,87000,118.0
+Wolfs,Buddy Cop,6.5,103000,108.0
+Sew Torn,Comedy,6.0,3100,100.0
+The Friend,Comedy,6.4,7200,119.0
+Inside Out 2,Coming-of-Age,7.5,249000,96.0
+Here,Coming-of-Age,6.3,28000,104.0
+My Old Ass,Coming-of-Age,6.9,47000,89.0
+IF,Computer Animation,6.4,66000,104.0
+Moana 2,Computer Animation,6.3,125000,100.0
+Despicable Me 4,Computer Animation,6.2,79000,94.0
+Relay,Conspiracy Thriller,7.0,35000,112.0
+The Beekeeper,Conspiracy Thriller,6.3,179000,105.0
+Conclave,Conspiracy Thriller,7.4,258000,120.0
+Carry-On,Conspiracy Thriller,6.5,193000,119.0
+Anora,Dark Comedy,7.4,271000,139.0
+Abigail,Dark Comedy,6.5,118000,109.0
+Kinds of Kindness,Dark Comedy,6.4,71000,164.0
+Bone Lake,Dark Comedy,5.6,13000,94.0
+Friendship,Dark Comedy,6.6,39000,100.0
+It's What's Inside,Dark Comedy,6.6,51000,103.0
+A Different Man,Dark Comedy,6.9,38000,112.0
+Better Man,Dark Comedy,7.5,45000,135.0
+Miller's Girl,Dark Comedy,5.2,27000,93.0
+Sketch,Dark Comedy,6.6,6100,93.0
+Nosferatu,Dark Fantasy,7.1,265000,132.0
+Damsel,Dark Fantasy,6.1,119000,110.0
+Megalopolis,Dark Fantasy,4.7,42000,138.0
+Love Lies Bleeding,Dark Romance,6.6,64000,104.0
+Twisters,Disaster,6.5,194000,122.0
+A Complete Unknown,Docudrama,7.3,117000,141.0
+Saturday Night,Docudrama,6.9,39000,109.0
+The Apprentice,Docudrama,7.1,73000,122.0
+The Salt Path,Docudrama,6.6,6900,115.0
+September 5,Docudrama,7.1,36000,95.0
+2073,Documentary,5.1,4200,85.0
+It Ends with Us,Drama,6.3,101000,130.0
+The Penguin Lessons,Drama,7.1,11000,111.0
+All of You,Drama,6.3,9400,98.0
+The Assessment,Dystopian Sci-Fi,6.6,23000,114.0
+The Brutalist,Epic,7.2,136000,216.0
+Horizon: An American Saga - Chapter 1,Epic,6.6,45000,181.0
+Babygirl,Erotic Thriller,5.8,81000,114.0
+Arthur the King,Extreme Sport,7.0,39000,107.0
+Wicked,Fairy Tale,7.3,228000,160.0
+The Idea of You,Feel-Good Romance,6.3,84000,115.0
+We Live in Time,Feel-Good Romance,7.0,72000,108.0
+Oddity,Folk Horror,6.7,57000,98.0
+The Watchers,Folk Horror,5.7,69000,102.0
+The Count of Monte Cristo,French,7.6,48000,178.0
+Survive,French,4.6,4700,90.0
+How to Make a Killing,French,6.5,3700,109.0
+Kraven the Hunter,Globetrotting Adventure,5.5,81000,127.0
+The Order,Heist,6.8,62000,116.0
+Red One,Holiday Comedy,6.2,159000,123.0
+Parthenope,Italian,6.5,20000,137.0
+Attack on Titan: The Last Attack,Japanese,9.1,27000,145.0
+Joker: Folie à Deux,Jukebox Musical,5.2,182000,138.0
+Mahavatar Narsimha,Kannada,8.5,47000,130.0
+Exhuma,Korean,6.9,29000,134.0
+Juror #2,Legal Drama,7.0,124000,114.0
+Vaazha: Biopic of a Billion Boys,Malayalam,7.3,6100,125.0
+Big World,Mandarin,7.5,2600,131.0
+Land of Bad,Martial Arts,6.6,58000,113.0
+Fight or Flight,Martial Arts,6.4,26000,102.0
+The Killer,Martial Arts,5.7,17000,126.0
+We Bury the Dead,Monster Horror,5.6,11000,94.0
+Spermageddon,Norwegian,5.4,3800,80.0
+Rebel Ridge,One-Person Army Action,6.8,102000,131.0
+Small Things Like These,Period Drama,6.7,37000,98.0
+On Swift Horses,Period Drama,6.0,6200,119.0
+Queer,Period Drama,6.3,30000,137.0
+The Six Triple Eight,Period Drama,6.7,32000,127.0
+The Seed of the Sacred Fig,Persian,7.5,20000,167.0
+Civil War,Political Drama,7.0,267000,109.0
+Mean Girls,Pop Musical,5.5,41000,112.0
+I'm Still Here,Portuguese,8.1,147000,137.0
+The Life of Chuck,Psychological Drama,7.3,68000,111.0
+Challengers,Psychological Drama,7.0,178000,131.0
+Speak No Evil,Psychological Drama,6.8,133000,110.0
+Spaceman,Psychological Drama,5.7,47000,107.0
+The Room Next Door,Psychological Drama,6.8,28000,107.0
+Presence,Psychological Drama,6.1,43000,84.0
+The Return,Psychological Drama,6.3,14000,116.0
+The Outrun,Psychological Drama,6.9,22000,118.0
+Killer Heat,Psychological Drama,5.6,15000,95.0
+Heretic,Psychological Horror,7.0,224000,111.0
+Trap,Psychological Horror,5.8,164000,105.0
+Don't Move,Psychological Horror,5.8,45000,92.0
+The Strangers: Chapter 1,Psychological Horror,4.7,29000,91.0
+Eden,Psychological Thriller,6.5,43000,129.0
+Blink Twice,Psychological Thriller,6.5,129000,102.0
+Mothers' Instinct,Psychological Thriller,6.3,24000,94.0
+Rabb Da Radio 3,Punjabi,9.9,1600,119.0
+The Ministry of Ungentlemanly Warfare,Quest,6.8,157000,122.0
+Ricky Stanicky,Raunchy Comedy,6.2,62000,113.0
+The Fall Guy,Romantic Comedy,6.8,260000,126.0
+Fly Me to the Moon,Romantic Comedy,6.6,59000,132.0
+A Family Affair,Romantic Comedy,5.4,40000,111.0
+MaXXXine,Serial Killer,6.2,86000,103.0
+Tell Me What You Want,Spanish,4.0,2500,114.0
+Your Fault,Spanish,5.3,19000,118.0
+Argylle,Spy,5.6,100000,139.0
+Madame Web,Superhero,4.1,114000,116.0
+Ghostbusters: Frozen Empire,Supernatural Fantasy,6.1,105000,115.0
+Salem's Lot,Supernatural Horror,5.6,41000,114.0
+Something in the Water,Survival,4.1,5900,86.0
+Sleeping Dogs,Suspense Mystery,6.2,27000,110.0
+Maharaja,Tamil,8.3,81000,141.0
+Quotation Gang,Tamil,8.7,62,118.0
+Pushpa: The Rule - Part 2,Telugu,6.0,67000,201.0
+Caddo Lake,Time Travel,6.8,55000,103.0
+Lift,Unknown,5.6,53000,107.0
+The First Omen,Unknown,6.5,71000,119.0
+Upgraded,Unknown,6.1,33000,104.0
+Gaslit by My Husband: The Morgan Metzer Story,Unknown,5.8,1300,88.0
+Wallace & Gromit: Vengeance Most Fowl,Unknown,7.5,41000,82.0
+Jackpot!,Unknown,5.8,35000,106.0
+No Other Land,Unknown,8.2,34000,92.0
+The Forge,Unknown,6.8,6000,124.0
+Sidelined: The QB and Me,Unknown,5.8,6100,99.0
+Rust,Unknown,5.7,5000,139.0
+Kneecap,Unknown,7.6,25000,105.0
+Rebel Moon - Part Two: The Scargiver,Unknown,5.3,64000,122.0
+The Union,Unknown,5.5,58000,107.0
+Under Paris,Unknown,5.2,40000,104.0
+Monster Summer,Unknown,5.7,7500,97.0
+Look Back,Unknown,7.8,22000,58.0
+Old Guy,Unknown,5.3,6100,94.0
+Night Swim,Unknown,4.7,32000,98.0
+The Deliverance,Unknown,5.1,25000,112.0
+The Luckiest Man in America,Unknown,6.2,8100,91.0
+Harold and the Purple Crayon,Unknown,5.7,10000,90.0
+Unsung Hero,Unknown,7.0,5900,113.0
+Maria,Unknown,6.4,25000,124.0
+The Killer's Game,Unknown,5.8,21000,104.0
+Back to Black,Unknown,6.3,31000,122.0
+The Surfer,Unknown,5.9,20000,100.0
+Nr. 24,Unknown,7.5,20000,111.0
+MadS,Unknown,6.3,12000,89.0
+King Ivory,Unknown,6.2,1600,130.0
+Memoir of a Snail,Unknown,7.8,25000,95.0
+Unstoppable,Unknown,6.8,5300,116.0
+Uglies,Unknown,4.7,37000,100.0
+Riff Raff,Unknown,5.7,8800,103.0
+Never Let Go,Unknown,5.4,19000,101.0
+The Crow,Unknown,4.7,41000,111.0
+The Rule of Jenny Pen,Unknown,6.1,11000,104.0
+The Thicket,Unknown,5.9,5800,105.0
+The Girl with the Needle,Unknown,7.5,20000,123.0
+Joy,Unknown,7.1,12000,115.0
+Emilia Pérez,Unknown,5.3,113000,132.0
+U Are the Universe,Unknown,7.8,5000,90.0
+The Wonderful Story of Henry Sugar and Three More,Unknown,7.1,12000,88.0
+Guacamole Yesterdays,Unknown,8.3,31,
+Mon Potongo,Unknown,4.8,1000,149.0
+Azrael,Unknown,5.3,14000,86.0
+How to Make Millions Before Grandma Dies,Unknown,7.9,22000,125.0
+Barron's Cove,Unknown,6.1,2000,116.0
+The Backrooms,Unknown,8.3,107,63.0
+Marmalade,Unknown,6.3,4600,99.0
+Long Distance,Unknown,5.7,6600,86.0
+Bob Marley: One Love,Unknown,6.2,39000,107.0
+Lisa Frankenstein,Unknown,6.1,32000,101.0
+Custom,Unknown,4.2,219,76.0
+Hard Truths,Unknown,7.2,9100,97.0
+In a Violent Nature,Unknown,5.5,31000,94.0
+Unfrosted,Unknown,5.5,37000,97.0
+Four Letters of Love,Unknown,6.0,1400,125.0
+The Last Showgirl,Unknown,6.5,21000,88.0
+Mary,Unknown,5.3,9200,112.0
+Empire Waist,Unknown,6.2,623,97.0
+Winter Spring Summer or Fall,Unknown,6.1,6000,97.0
+Bob Trevino Likes It,Unknown,7.4,7500,101.0
+Cellar Door,Unknown,5.2,7000,97.0
+Homestead,Unknown,5.2,5300,112.0
+Damaged,Unknown,4.7,9200,97.0
+William Tell,Unknown,5.7,7600,134.0
+All We Imagine as Light,Unknown,7.0,14000,118.0
+The Silent Hour,Unknown,6.1,10000,99.0
+Turtles All the Way Down,Unknown,6.6,8800,111.0
+Lucky Baskhar,Unknown,8.0,42000,148.0
+Apocalypse Z: The Beginning of the End,Unknown,6.1,23000,117.0
+Bird,Unknown,7.0,13000,119.0
+Dirty Angels,Unknown,4.6,6900,104.0
+Blitz,Unknown,6.2,19000,120.0
+Incoming,Unknown,5.8,17000,91.0
+Somnium,Unknown,4.9,1500,92.0
+Sacramento,Unknown,5.9,4000,89.0
+Bring Them Down,Unknown,6.4,6100,106.0
+Article 370,Unknown,7.8,28000,158.0
+Young Hearts,Unknown,7.9,8700,99.0
+Kalki 2898 AD,Unknown,7.0,76000,180.0
+Aavesham,Unknown,7.8,33000,155.0
+Apartment 7A,Unknown,5.9,20000,107.0
+Slingshot,Unknown,5.7,12000,108.0
+Queen of the Ring,Unknown,6.4,3200,140.0
+Emmanuelle,Unknown,4.1,3200,107.0
+The Shrouds,Unknown,5.7,8900,120.0
+Y2K,Unknown,4.7,20000,91.0
+My Undesirable Friends: Part I - Last Air in Moscow,Unknown,8.0,235,324.0
+Arcadian,Unknown,5.5,28000,92.0
+Young Woman and the Sea,Unknown,7.5,20000,129.0
+Witchboard,Unknown,5.1,3100,112.0
+Heresy,Unknown,6.6,437,61.0
+Dìdi,Unknown,7.3,16000,93.0
+Succubus,Unknown,4.7,2100,103.0
+The Tearsmith,Unknown,5.2,15000,103.0
+Meiyazhagan,Unknown,8.5,22000,177.0
+Descendants: The Rise of Red,Unknown,4.7,8200,95.0
+Chime,Unknown,6.4,3700,45.0
+Jab Khuli Kitaab,Unknown,8.6,8100,115.0
+No Way Up,Unknown,4.6,12000,90.0
+My Favourite Cake,Unknown,7.4,10000,97.0
+Do Not Enter,Unknown,5.3,1000,85.0
+Hellboy: The Crooked Man,Unknown,4.5,18000,99.0
+The Children's Train,Unknown,7.4,9900,106.0
+Secret Mall Apartment,Unknown,7.0,3000,92.0
+Jane Austen Wrecked My Life,Unknown,6.2,3100,98.0
+The Master and Margarita,Unknown,7.1,6800,156.0
+Stree 2: Sarkate Ka Aatank,Unknown,6.9,47000,147.0
+The Exorcism,Unknown,4.2,13000,95.0
+Romance on the Ranch,Unknown,6.7,649,88.0
+Harvest,Unknown,6.0,2100,133.0
+Twilight of the Warriors: Walled In,Unknown,6.9,12000,126.0
+Amber Alert,Unknown,6.1,8100,90.0
+Imaginary,Unknown,4.8,20000,104.0
+Someone Like You,Unknown,5.9,2800,118.0
+Lembayung,Unknown,5.8,902,123.0
+Manjummel Boys,Unknown,8.2,33000,135.0
+Scoop,Unknown,6.5,22000,102.0
+Woodwalkers,Unknown,5.0,1200,103.0
+Die Alone,Unknown,5.8,5800,90.0
+Sting,Unknown,5.7,19000,91.0
+Nickel Boys,Unknown,6.9,24000,140.0
+Solo Leveling: ReAwakening,Unknown,8.7,17000,121.0
+Lilies Not for Me,Unknown,7.1,1800,99.0
+Ghostlight,Unknown,7.5,8100,115.0
+Watchmen: Chapter I,Unknown,7.1,8300,83.0
+Crossing,Unknown,7.4,6600,106.0
+Role Play,Unknown,5.5,21000,100.0
+Half Baked: Totally High,Unknown,4.6,422,97.0
+The Fix,Unknown,4.7,2400,98.0
+Lowlifes,Unknown,6.2,7800,90.0
+Cloud,Unknown,6.5,4600,124.0
+Uprising,Unknown,6.6,7100,126.0
+The Greatest Hits,Unknown,6.3,8900,94.0
+Time Cut,Unknown,5.1,23000,91.0
+A Nice Indian Boy,Unknown,7.3,7700,96.0
+Horizon: An American Saga - Chapter 2,Western Epic,7.0,1800,190.0
